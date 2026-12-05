@@ -278,28 +278,28 @@ function solveSkill(run, targetSeconds, tolerance, maxIterations, constants) {
 function run_test(fixed=false)
 {
     const sourceRows = [
-  {
-    input: 1,
-    timePosition: 50,
-    frameWindow: 20
-  },
-  {
-    input: 2,
-    timePosition: 95,
-    frameWindow: 15
-  },
-  {
-    input: 3,
-    timePosition: 125,
-    frameWindow: 8
-  }
-];
+        {
+            input: 1,
+            timePosition: 50,
+            frameWindow: 20
+        },
+        {
+            input: 2,
+            timePosition: 95,
+            frameWindow: 15
+        },
+        {
+            input: 3,
+            timePosition: 125,
+            frameWindow: 8
+        }
+    ];
 
-const constants = {
+    const constants = {
         kt: 0,
         ku: 0,
         kc: 0,
-      };
+    };
 
     // const constants = DEFAULT_CONSTANTS;
     const run = parseRun(sourceRows, {
@@ -324,9 +324,6 @@ const constants = {
     console.log(result);
 }
 
-run_test(true);
-
-
-
+run_test(false);
 
 // })();

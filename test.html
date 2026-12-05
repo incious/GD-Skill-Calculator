@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f1f5f9;
+    --text: #0f172a;
+    --accent: #3b82f6;
+  }
+
+  body.dark-theme {
+    --bg: #121212;
+    --surface: #1e293b;
+    --text: #f8fafc;
+    --accent: #60a5fa;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    transition: background-color 0.25s, color 0.25s;
+    padding: 2rem;
+  }
+
+  .widget-card {
+    background-color: var(--surface);
+    padding: 1.5rem;
+    border-radius: 12px;
+    max-width: 300px;
+    margin-top: 1rem;
+  }
+
+  button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+  <button id="theme-toggle">Toggle Dark Mode</button>
+
+  <div class="widget-card">
+    <h3>Dark Theme Widget</h3>
+    <p>This card adapts automatically using CSS variables.</p>
+  </div>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-theme');
+    });
+  </script>
+
+</body>
+</html>

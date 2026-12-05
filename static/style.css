@@ -1,0 +1,61 @@
+:root {
+    --bg: #ffffff;
+    --surface: #f1f5f9;
+    --text: #0f172a;
+    --accent: #3b82f6;
+}
+
+body.dark-theme {
+    --bg: #121212;
+    --surface: #1e293b;
+    --text: #f8fafc;
+    --accent: #60a5fa;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    transition: background-color 0.25s, color 0.25s;
+    padding: 2rem;
+}
+
+.widget-card {
+    background-color: var(--surface);
+    padding: 1.5rem;
+    border-radius: 12px;
+    max-width: 400px;
+    margin-top: 1rem;
+}
+
+button {
+    background: var(--accent);
+    color: var(--text);
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#main-content {
+position: absolute;
+  top: 200px;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.grid-item-number{
+    text-align: right;
+}
+
+.level-table-cell{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.level-table-header{
+    background: #0E2230;
+}
