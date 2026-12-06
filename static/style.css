@@ -24,7 +24,7 @@ body {
     background-color: var(--surface);
     padding: 1.5rem;
     border-radius: 12px;
-    max-width: 400px;
+    max-width: 600px;
     margin-top: 1rem;
 }
 
@@ -42,13 +42,22 @@ position: absolute;
   top: 200px;
 }
 
-.grid-container{
+.two-grid-container{
     display: grid;
     grid-template-columns: auto auto;
 }
 
+.four-grid-container{
+    display: grid;
+    column-gap: 16px;
+    grid-template-columns: auto auto auto auto;
+    grid-template-columns: 110px 30px 140px 30px;
+    color: #D9CAC7;
+}
+
 .grid-item-number{
     text-align: right;
+    /*padding-right: 10px;*/
 }
 
 .level-table-cell{

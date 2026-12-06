@@ -11,6 +11,13 @@
   <link rel="stylesheet" href="static/style.css">
 </head>
 
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="data/precision_data.js"></script>
+<script src="static/gd_main.js"></script>
+
+
+
+
 <body class="dark-theme">
   <nav id="mainNav">
   <a href="index.html" class="nav-logo">
@@ -35,22 +42,14 @@
 <div id="main-content" >
   <h1 style="color:#918684">Levels Included</h1>
   <br><br>
-  <h3>Statistics</h3>
-  <div id="level stats" class="grid-container widget-card">
+  <h3>Summary</h3>
+  <div id="level-stats" class="widget-card">
 
-    <div><b># of levels:</b></div> <div class="grid-item-number"><b>20</b></div>
-    <div># Easy:</div> <div class="grid-item-number">10</div>
-    <div># Medium:</div> <div class="grid-item-number">7</div>
-    <div># Evil Demon shit:</div> <div class="grid-item-number">3</div>
-    <div>&nbsp;</div> <div>&nbsp;</div>
-    <div>Avg Precision:</div> <div class="grid-item-number">100</div>
-    <div>Min Precision:</div> <div class="grid-item-number">10</div>
-    <div>Max Precision:</div> <div class="grid-item-number">254</div>
   </div>
   <br><br>
   <div>
     Import new level file: &nbsp;&nbsp;
-    <button text="Import File">Import File</button>
+    <button id="import-button" text="Import File">Import File</button>
   </div>
   <br><br>
   <table>
