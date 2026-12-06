@@ -25,3 +25,13 @@
 - erf(value)- called by probabilityTwoSided
 
 - Look at collectInputRows() to see how input are collected (returns run object)
+
+- Level metadata:
+  - Name
+  - Difficulty
+  - Duration (get from data)
+  - Precision (calced from data)
+  - Creator
+  - Rated?- checkbox
+  - Date uploaded (timestamp)
+  - User uploaded

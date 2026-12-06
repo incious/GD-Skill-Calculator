@@ -15,9 +15,6 @@
 <script src="data/precision_data.js"></script>
 <script src="static/gd_main.js"></script>
 
-
-
-
 <body class="dark-theme">
   <nav id="mainNav">
   <a href="index.html" class="nav-logo">
@@ -39,42 +36,83 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
-<div id="main-content" >
+
+<div id="main-content">
   <h1 style="color:#918684">Levels Included</h1>
   <br><br>
-  <h3>Summary</h3>
   <div id="level-stats" class="widget-card">
+    <h3>Summary</h3>
+  </div>
+
+  <div id="level-detail-div">
+    <div>
+      <button id="import-button">New Level</button>
+    </div>
+    <div id="import-div" class="widget-card-import" hidden>
+
+      <div id="import-param-div" >
+        <div class="two-grid-container">
+          <div>
+            <label for="level-name-input">Level Name:</label>
+            <br>
+            <input id="level-name-input" class="text-input" type="text"/>
+          </div>
+          <div>
+            <label for="level-diff-select">Difficulty:</label>
+            <br>
+            <select id="level-diff-select" class="combo-select">
+              <option value="auto">Auto</option>
+              <option value="easy">Easy</option>
+              <option value="normal">Normal</option>
+              <option value="hard">Hard</option>
+              <option value="harder">Harder</option>
+              <option value="insane">Insane</option>
+            </select>
+          </div>
+          <div>
+            <label for="level-creator-input">Creator:</label>
+            <br>
+            <input id="level-creator-input" class="text-input"  type="text"/>
+          </div>
+          <div>
+            <label for="level-rated-input">Rated:</label>
+            <br>
+            <input id="level-rated-input" type="checkbox"/>
+          </div>
+
+          <div>
+            <br>
+            <button id="import-submit-button" style="width:120px">Import Level</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <br><br>
+    <table>
+      <tbody id="level-table">
+      <tr>
+        <th class="level-table-header">Level</th>
+        <th class="level-table-header">Difficulty</th>
+        <th class="level-table-header">Duration</th>
+        <th class="level-table-header">Precision</th>
+      </tr>
+      <tr>
+        <td class="level-table-cell">Bloodbath</td>
+        <td class="level-table-cell">Extreme</td>
+        <td class="level-table-cell">30 seconds</td>
+        <td class="level-table-cell">129.4</td>
+      </tr>
+      <tr>
+        <td class="level-table-cell">Cataclysm</td>
+        <td class="level-table-cell">Living Hell</td>
+        <td class="level-table-cell">100 minutes</td>
+        <td class="level-table-cell">1000.66</td>
+      </tr>
+      </tbody>
+    </table>
 
   </div>
-  <br><br>
-  <div>
-    Import new level file: &nbsp;&nbsp;
-    <button id="import-button" text="Import File">Import File</button>
-  </div>
-  <br><br>
-  <table>
-  <tbody>
-  <tr>
-    <th class="level-table-header">Level</th>
-    <th class="level-table-header">Difficulty</th>
-    <th class="level-table-header">Duration</th>
-    <th class="level-table-header">Precision</th>
-  </tr>
-  <tr>
-    <td class="level-table-cell">Bloodbath</td>
-    <td class="level-table-cell">Extreme</td>
-    <td class="level-table-cell">30 seconds</td>
-    <td class="level-table-cell">129.4</td>
-  </tr>
-  <tr>
-    <td class="level-table-cell">Cataclysm</td>
-    <td class="level-table-cell">Living Hell</td>
-    <td class="level-table-cell">100 minutes</td>
-    <td class="level-table-cell">1000.66</td>
-  </tr>
-  </tbody>
-</table>
-</div>
 
 
 

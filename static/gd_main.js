@@ -38,12 +38,13 @@ $(document).ready(function() {
             <div>Min Precision:</div> <div class="grid-item-number">${stats.min_precision}</div><div>&nbsp;</div> <div>&nbsp;</div>
             <div>Max Precision:</div> <div class="grid-item-number">${stats.max_precision}</div><div>&nbsp;</div> <div>&nbsp;</div>
         </div>
-        
-       
     `);
 
+
+       
     $("#import-button").click(function(){
-        alert("");
+        $("#import-div").show();
+        $("#import-button").css("background","#1F1E1E");
     });
 
 });
