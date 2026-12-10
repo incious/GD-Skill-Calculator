@@ -18,8 +18,8 @@ var precision_data_txt=`
       "max_precision": -1
     },
     "levels":
-    [
+    {
 
-    ]
+    }
   }
 `;
