@@ -44,12 +44,16 @@ button {
     display:grid;
     grid-template-columns: auto auto;
     column-gap: 40px;
+   /*background-image: repeating-linear-gradient(45deg,transparent 0,transparent 119px,rgba(74,158,232,.35) 119px,rgba(74,158,232,.35) 120px),*/
+   /* repeating-linear-gradient(-45deg,transparent 0,transparent 119px,rgba(74,158,232,.35) 119px,rgba(74,158,232,.35) 120px);*/
+
 }
 
 .two-grid-container{
     display: grid;
     grid-template-columns: auto auto;
     column-gap: 16px;
+    row-gap: 8px;
 }
 
 .four-grid-container{
@@ -96,4 +100,9 @@ button {
     max-width: 600px;
     margin-top: 1rem;
     border: 1px solid #707070;
+}
+
+.import-validate-text{
+    color: #D44124;
+    font-size: 9pt;
 }

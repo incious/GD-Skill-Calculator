@@ -13,6 +13,7 @@
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
 <script src="data/precision_data.js"></script>
+<script src="static/calculator.js"></script>
 <script src="static/gd_main.js"></script>
 
 <body class="dark-theme">
@@ -40,9 +41,11 @@
 <div id="main-content">
   <h1 style="color:#918684">Levels Included</h1>
   <br><br>
-  <div id="level-stats" class="widget-card">
-    <h3>Summary</h3>
-  </div>
+  <dif id="summary-div">
+    <div id="level-stats" class="widget-card">
+      <h3>Summary</h3>
+    </div>
+  </dif>
 
   <div id="level-detail-div">
     <div>
@@ -51,6 +54,13 @@
     <div id="import-div" class="widget-card-import" hidden>
 
       <div id="import-param-div" >
+
+        <div id="import-validate-div" >
+          <span id="import-validate-levelname" class="import-validate-text" hidden>Please enter a level name.</span>
+          <br>
+          <span id="import-validate-creator" class="import-validate-text" hidden>Please enter a creator.</span>
+        </div>
+
         <div class="two-grid-container">
           <div>
             <label for="level-name-input">Level Name:</label>
@@ -67,6 +77,11 @@
               <option value="hard">Hard</option>
               <option value="harder">Harder</option>
               <option value="insane">Insane</option>
+              <option value="easy_demon">Easy Demon</option>
+              <option value="medium_demon">Medium Demon</option>
+              <option value="hard_demon">Hard Demon</option>
+              <option value="insane_demon">Insane Demon</option>
+              <option value="extreme_demon">Extreme Demon</option>
             </select>
           </div>
           <div>
@@ -75,14 +90,22 @@
             <input id="level-creator-input" class="text-input"  type="text"/>
           </div>
           <div>
+            <br>
             <label for="level-rated-input">Rated:</label>
             <br>
             <input id="level-rated-input" type="checkbox"/>
           </div>
 
           <div>
+            <span id="import-validate-file" class="import-validate-text" hidden>Please choose a NANDL JSON file.</span>
+            <input id="import-file" type="file" accept=".json,application/json"  name="Select file">
+          </div>
+
+          <div>&nbsp;</div>
+
+          <div>
             <br>
-            <button id="import-submit-button" style="width:120px">Import Level</button>
+            <button id="import-submit-button" style="width:140px">Generate JSON</button>
           </div>
 
         </div>
@@ -94,26 +117,28 @@
       <tr>
         <th class="level-table-header">Level</th>
         <th class="level-table-header">Difficulty</th>
+        <th class="level-table-header">Creator</th>
         <th class="level-table-header">Duration</th>
         <th class="level-table-header">Precision</th>
       </tr>
-      <tr>
-        <td class="level-table-cell">Bloodbath</td>
-        <td class="level-table-cell">Extreme</td>
-        <td class="level-table-cell">30 seconds</td>
-        <td class="level-table-cell">129.4</td>
-      </tr>
-      <tr>
-        <td class="level-table-cell">Cataclysm</td>
-        <td class="level-table-cell">Living Hell</td>
-        <td class="level-table-cell">100 minutes</td>
-        <td class="level-table-cell">1000.66</td>
-      </tr>
+<!--      <tr>-->
+<!--        <td class="level-table-cell">Bloodbath</td>-->
+<!--        <td class="level-table-cell">Extreme</td>-->
+<!--        <td class="level-table-cell">30 seconds</td>-->
+<!--        <td class="level-table-cell">129.4</td>-->
+<!--      </tr>-->
+<!--      <tr>-->
+<!--        <td class="level-table-cell">Cataclysm</td>-->
+<!--        <td class="level-table-cell">Living Hell</td>-->
+<!--        <td class="level-table-cell">100 minutes</td>-->
+<!--        <td class="level-table-cell">1000.66</td>-->
+<!--      </tr>-->
       </tbody>
     </table>
 
   </div>
 
+</div>
 
 
 </body>
