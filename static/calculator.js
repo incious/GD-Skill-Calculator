@@ -324,6 +324,6 @@ function run_test(fixed=false)
     console.log(result);
 }
 
-run_test(false);
+// run_test(false);
 
 // })();
