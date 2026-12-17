@@ -123,8 +123,8 @@ function runCalculatorAndMakeUpdatedDataFile(){
     var num_insane_demon = 0;
     var num_extreme_demon = 0;
 
-    var min_precision = 0;
-    var max_precision = Number.MAX_SAFE_INTEGER;
+    var min_precision = Number.MAX_SAFE_INTEGER;
+    var max_precision = 0;
     var tot_precision = 0;
     var count = 0;
 
@@ -166,8 +166,8 @@ function runCalculatorAndMakeUpdatedDataFile(){
                 break;
         }
 
-        if (value.precision > min_precision) min_precision = value.precision;
-        if (value.precision < max_precision) max_precision = value.precision;
+        if (value.precision > max_precision) max_precision = value.precision;
+        if (value.precision < min_precision) min_precision = value.precision;
         tot_precision += value.precision;
         count++;
     });
@@ -180,6 +180,7 @@ function runCalculatorAndMakeUpdatedDataFile(){
     precision_data.stats.num_harder = num_harder;
     precision_data.stats.num_insane = num_insane;
     precision_data.stats.num_easy_demon = num_easy_demon;
+    precision_data.stats.num_medium_demon = num_medium_demon;
     precision_data.stats.num_hard_demon = num_hard_demon;
     precision_data.stats.num_insane_demon = num_insane_demon;
     precision_data.stats.num_extreme_demon = num_extreme_demon;
