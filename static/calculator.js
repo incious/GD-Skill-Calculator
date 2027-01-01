@@ -1,3 +1,8 @@
+////////GD precision calculator
+// THE PRECISION CALCULATION ALGORITHM WAS WRITTEN BY NaNDL. Much thanks for letting us use the code.
+// See https://nandl.pages.dev/#about
+//
+
 // (function () {
 //   "use strict";
 //TODO: Do we need?
