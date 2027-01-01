@@ -8,13 +8,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/templatemo-623-novapay-style.css">
+  <link rel="stylesheet" href="static/style.css">
 </head>
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-<script src="static/gd_main.js"></script>
+<script src="data/precision_data.js"></script>
+<script src="static/calculator.js"></script>
+<script src="static/calculator_script.js"></script>
 
-<body>
-  <nav id="mainNav">
+<body class="dark-theme">
+<nav id="mainNav">
   <a href="index.html" class="nav-logo">
     <div class="nav-logo-mark">
       <img src="favicon.png" height="120" width="120"/>
@@ -34,6 +37,33 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
+
+<div id="main-content">
+  <h1 style="color:#918684">GD Skill Precision Calculator</h1>
+  <br><br>
+  <div class="widget-card-wide">
+    <label for="filter-dropdown-input">Level Name:</label>
+    <br>
+    <input id="filter-dropdown-input" class="text-input" type="text"/>
+
+    <div id="calc-filter-dropdown-content" class="filter-dropdown-content">
+      <ul id="calc-filter-dropdown-list">
+<!--        <li class="calc-filter-dropdown-val">Something</li>-->
+<!--        <li class="calc-filter-dropdown-val">Something else</li>-->
+<!--        <li class="calc-filter-dropdown-val">One more damn other</li>-->
+      </ul>
+    </div>
+
+    <br><br>
+    <label for="perc-complete-input">Percentage Completed:</label>&nbsp;&nbsp;
+    <input id="perc-complete-input" class="perc-input" type="text"/>%
+
+    <br><br>
+    <button id="import-submit-button" style="width:140px">Calculate</button>
+
+  </div>
+</div>
+
 </body>
 
 </html>

@@ -87,6 +87,15 @@ button {
     font-size: 12pt;
 }
 
+.perc-input{
+    padding: 8px 10px;
+    background: #0A1A28;
+    border: 1px solid #333842;
+    width: 60px;
+    color: #D9CAC7;
+    font-size: 12pt;
+}
+
 .combo-select{
     background: #0A1A28;
     color: #D9CAC7;
@@ -106,3 +115,47 @@ button {
     color: #D44124;
     font-size: 9pt;
 }
+
+.widget-card-wide {
+    background-color: var(--surface);
+    padding: 1.5rem;
+    border-radius: 12px;
+    max-width: 550px;
+    margin-top: 1rem;
+    border: 1px solid #707070;
+}
+
+#filter-dropdown-input {
+  box-sizing: border-box;
+  background-image: url('searchicon.png');
+  background-position: 14px 12px;
+  background-repeat: no-repeat;
+  font-size: 16px;
+  padding: 10px 20px 10px 45px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+}
+
+.filter-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.filter-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f6f6f6;
+  min-width: 230px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  z-index: 1;
+}
+
+.filter-dropdown-content li {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.filter-dropdown-content li:hover {background-color: #ddd;}

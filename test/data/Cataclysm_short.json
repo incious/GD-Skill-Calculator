@@ -1,0 +1,607 @@
+{
+  "format": "nandl-calculator",
+  "version": 1,
+  "settings": {
+    "gameFps": 240,
+    "windowFps": 240,
+    "respawnSeconds": 0,
+    "timeUnit": "frames"
+  },
+  "frameWindows": [
+    {
+      "input": 1,
+      "timePosition": 251,
+      "frameWindow": 65
+    },
+    {
+      "input": 2,
+      "timePosition": 304,
+      "frameWindow": 42
+    },
+    {
+      "input": 3,
+      "timePosition": 460,
+      "frameWindow": 30
+    },
+    {
+      "input": 4,
+      "timePosition": 571,
+      "frameWindow": 42
+    },
+    {
+      "input": 5,
+      "timePosition": 703,
+      "frameWindow": 34
+    },
+    {
+      "input": 6,
+      "timePosition": 912,
+      "frameWindow": 18
+    },
+    {
+      "input": 7,
+      "timePosition": 959,
+      "frameWindow": 33
+    },
+    {
+      "input": 8,
+      "timePosition": 1103,
+      "frameWindow": 57
+    },
+    {
+      "input": 9,
+      "timePosition": 1332,
+      "frameWindow": 34
+    },
+    {
+      "input": 10,
+      "timePosition": 1468,
+      "frameWindow": 31
+    },
+    {
+      "input": 11,
+      "timePosition": 1498,
+      "frameWindow": 41
+    },
+    {
+      "input": 12,
+      "timePosition": 1543,
+      "frameWindow": 50
+    },
+    {
+      "input": 13,
+      "timePosition": 1578,
+      "frameWindow": 22
+    },
+    {
+      "input": 14,
+      "timePosition": 1616,
+      "frameWindow": 12
+    },
+    {
+      "input": 15,
+      "timePosition": 1664,
+      "frameWindow": 29
+    },
+    {
+      "input": 16,
+      "timePosition": 1714,
+      "frameWindow": 82
+    },
+    {
+      "input": 17,
+      "timePosition": 1747,
+      "frameWindow": 49
+    },
+    {
+      "input": 18,
+      "timePosition": 1769,
+      "frameWindow": 28
+    },
+    {
+      "input": 19,
+      "timePosition": 1793,
+      "frameWindow": 36
+    },
+    {
+      "input": 20,
+      "timePosition": 1819,
+      "frameWindow": 31
+    },
+    {
+      "input": 21,
+      "timePosition": 1850,
+      "frameWindow": 8
+    },
+    {
+      "input": 22,
+      "timePosition": 1916,
+      "frameWindow": 44
+    },
+    {
+      "input": 23,
+      "timePosition": 1940,
+      "frameWindow": 45
+    },
+    {
+      "input": 24,
+      "timePosition": 1961,
+      "frameWindow": 36
+    },
+    {
+      "input": 25,
+      "timePosition": 1983,
+      "frameWindow": 31
+    },
+    {
+      "input": 26,
+      "timePosition": 2003,
+      "frameWindow": 10
+    },
+    {
+      "input": 27,
+      "timePosition": 2069,
+      "frameWindow": 21
+    },
+    {
+      "input": 28,
+      "timePosition": 2088,
+      "frameWindow": 37
+    },
+    {
+      "input": 29,
+      "timePosition": 2109,
+      "frameWindow": 25
+    },
+    {
+      "input": 30,
+      "timePosition": 2135,
+      "frameWindow": 27
+    },
+    {
+      "input": 31,
+      "timePosition": 2159,
+      "frameWindow": 10
+    },
+    {
+      "input": 32,
+      "timePosition": 2216,
+      "frameWindow": 8
+    },
+    {
+      "input": 33,
+      "timePosition": 2266,
+      "frameWindow": 6
+    },
+    {
+      "input": 34,
+      "timePosition": 2306,
+      "frameWindow": 22
+    },
+    {
+      "input": 35,
+      "timePosition": 2338,
+      "frameWindow": 5
+    },
+    {
+      "input": 36,
+      "timePosition": 2381,
+      "frameWindow": 18
+    },
+    {
+      "input": 37,
+      "timePosition": 2420,
+      "frameWindow": 6
+    },
+    {
+      "input": 38,
+      "timePosition": 2470,
+      "frameWindow": 18
+    },
+    {
+      "input": 39,
+      "timePosition": 2531,
+      "frameWindow": 14
+    },
+    {
+      "input": 40,
+      "timePosition": 2566,
+      "frameWindow": 24
+    },
+    {
+      "input": 41,
+      "timePosition": 2615,
+      "frameWindow": 5
+    },
+    {
+      "input": 42,
+      "timePosition": 2676,
+      "frameWindow": 33
+    },
+    {
+      "input": 43,
+      "timePosition": 2713,
+      "frameWindow": 48
+    },
+    {
+      "input": 44,
+      "timePosition": 2753,
+      "frameWindow": 25
+    },
+    {
+      "input": 45,
+      "timePosition": 2782,
+      "frameWindow": 30
+    },
+    {
+      "input": 46,
+      "timePosition": 2827,
+      "frameWindow": 57
+    },
+    {
+      "input": 47,
+      "timePosition": 2836,
+      "frameWindow": 65
+    },
+    {
+      "input": 48,
+      "timePosition": 2893,
+      "frameWindow": 33
+    },
+    {
+      "input": 49,
+      "timePosition": 2915,
+      "frameWindow": 19
+    },
+    {
+      "input": 50,
+      "timePosition": 3415,
+      "frameWindow": 57
+    },
+    {
+      "input": 51,
+      "timePosition": 3640,
+      "frameWindow": 110
+    },
+    {
+      "input": 52,
+      "timePosition": 3661,
+      "frameWindow": 16
+    },
+    {
+      "input": 53,
+      "timePosition": 3721,
+      "frameWindow": 24
+    },
+    {
+      "input": 54,
+      "timePosition": 3767,
+      "frameWindow": 24
+    },
+    {
+      "input": 55,
+      "timePosition": 3793,
+      "frameWindow": 11
+    },
+    {
+      "input": 56,
+      "timePosition": 3885,
+      "frameWindow": 12
+    },
+    {
+      "input": 57,
+      "timePosition": 3929,
+      "frameWindow": 44
+    },
+    {
+      "input": 58,
+      "timePosition": 3971,
+      "frameWindow": 22
+    },
+    {
+      "input": 59,
+      "timePosition": 3998,
+      "frameWindow": 15
+    },
+    {
+      "input": 60,
+      "timePosition": 4103,
+      "frameWindow": 20
+    },
+    {
+      "input": 61,
+      "timePosition": 4139,
+      "frameWindow": 40
+    },
+    {
+      "input": 62,
+      "timePosition": 4178,
+      "frameWindow": 24
+    },
+    {
+      "input": 63,
+      "timePosition": 4236,
+      "frameWindow": 63
+    },
+    {
+      "input": 64,
+      "timePosition": 4276,
+      "frameWindow": 82
+    },
+    {
+      "input": 65,
+      "timePosition": 4319,
+      "frameWindow": 34
+    },
+    {
+      "input": 66,
+      "timePosition": 4350,
+      "frameWindow": 68
+    },
+    {
+      "input": 67,
+      "timePosition": 4392,
+      "frameWindow": 22
+    },
+    {
+      "input": 68,
+      "timePosition": 4435,
+      "frameWindow": 16
+    },
+    {
+      "input": 69,
+      "timePosition": 4500,
+      "frameWindow": 23
+    },
+    {
+      "input": 70,
+      "timePosition": 4553,
+      "frameWindow": 12
+    },
+    {
+      "input": 71,
+      "timePosition": 4595,
+      "frameWindow": 74
+    },
+    {
+      "input": 72,
+      "timePosition": 4606,
+      "frameWindow": 25
+    },
+    {
+      "input": 73,
+      "timePosition": 4642,
+      "frameWindow": 23
+    },
+    {
+      "input": 74,
+      "timePosition": 4686,
+      "frameWindow": 18
+    },
+    {
+      "input": 75,
+      "timePosition": 4704,
+      "frameWindow": 19
+    },
+    {
+      "input": 76,
+      "timePosition": 4719,
+      "frameWindow": 16
+    },
+    {
+      "input": 77,
+      "timePosition": 4787,
+      "frameWindow": 22
+    },
+    {
+      "input": 78,
+      "timePosition": 4811,
+      "frameWindow": 42
+    },
+    {
+      "input": 79,
+      "timePosition": 4828,
+      "frameWindow": 23
+    },
+    {
+      "input": 80,
+      "timePosition": 4879,
+      "frameWindow": 51
+    },
+    {
+      "input": 81,
+      "timePosition": 4932,
+      "frameWindow": 62
+    },
+    {
+      "input": 82,
+      "timePosition": 4962,
+      "frameWindow": 28
+    },
+    {
+      "input": 83,
+      "timePosition": 4990,
+      "frameWindow": 22
+    },
+    {
+      "input": 84,
+      "timePosition": 5113,
+      "frameWindow": 17
+    },
+    {
+      "input": 85,
+      "timePosition": 5151,
+      "frameWindow": 63
+    },
+    {
+      "input": 86,
+      "timePosition": 5241,
+      "frameWindow": 46
+    },
+    {
+      "input": 87,
+      "timePosition": 5302,
+      "frameWindow": 12
+    },
+    {
+      "input": 88,
+      "timePosition": 5338,
+      "frameWindow": 20
+    },
+    {
+      "input": 89,
+      "timePosition": 5379,
+      "frameWindow": 28
+    },
+    {
+      "input": 90,
+      "timePosition": 5419,
+      "frameWindow": 30
+    },
+    {
+      "input": 91,
+      "timePosition": 5507,
+      "frameWindow": 40
+    },
+    {
+      "input": 92,
+      "timePosition": 5552,
+      "frameWindow": 26
+    },
+    {
+      "input": 93,
+      "timePosition": 5593,
+      "frameWindow": 24
+    },
+    {
+      "input": 94,
+      "timePosition": 5614,
+      "frameWindow": 12
+    },
+    {
+      "input": 95,
+      "timePosition": 5706,
+      "frameWindow": 14
+    },
+    {
+      "input": 96,
+      "timePosition": 5896,
+      "frameWindow": 14
+    },
+    {
+      "input": 97,
+      "timePosition": 5961,
+      "frameWindow": 14
+    },
+    {
+      "input": 98,
+      "timePosition": 6030,
+      "frameWindow": 19
+    },
+    {
+      "input": 99,
+      "timePosition": 6120,
+      "frameWindow": 10
+    },
+    {
+      "input": 100,
+      "timePosition": 6173,
+      "frameWindow": 13
+    },
+    {
+      "input": 101,
+      "timePosition": 6257,
+      "frameWindow": 14
+    },
+    {
+      "input": 102,
+      "timePosition": 6327,
+      "frameWindow": 35
+    },
+    {
+      "input": 103,
+      "timePosition": 6383,
+      "frameWindow": 42
+    },
+    {
+      "input": 104,
+      "timePosition": 6438,
+      "frameWindow": 19
+    },
+    {
+      "input": 105,
+      "timePosition": 6649,
+      "frameWindow": 13
+    },
+    {
+      "input": 106,
+      "timePosition": 6694,
+      "frameWindow": 10
+    },
+    {
+      "input": 107,
+      "timePosition": 6793,
+      "frameWindow": 28
+    },
+    {
+      "input": 108,
+      "timePosition": 6869,
+      "frameWindow": 16
+    },
+    {
+      "input": 109,
+      "timePosition": 6972,
+      "frameWindow": 18
+    },
+    {
+      "input": 110,
+      "timePosition": 7012,
+      "frameWindow": 18
+    },
+    {
+      "input": 111,
+      "timePosition": 7052,
+      "frameWindow": 10
+    },
+    {
+      "input": 112,
+      "timePosition": 7120,
+      "frameWindow": 20
+    },
+    {
+      "input": 113,
+      "timePosition": 7161,
+      "frameWindow": 116
+    },
+    {
+      "input": 114,
+      "timePosition": 7220,
+      "frameWindow": 110
+    },
+    {
+      "input": 115,
+      "timePosition": 7272,
+      "frameWindow": 14
+    },
+    {
+      "input": 116,
+      "timePosition": 7299,
+      "frameWindow": 17
+    },
+    {
+      "input": 117,
+      "timePosition": 7335,
+      "frameWindow": 28
+    },
+    {
+      "input": 118,
+      "timePosition": 7364,
+      "frameWindow": 43
+    },
+    {
+      "input": 119,
+      "timePosition": 7375,
+      "frameWindow": 83
+    }
+  ]
+}
