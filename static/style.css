@@ -125,7 +125,7 @@ button {
     border: 1px solid #707070;
 }
 
-#filter-dropdown-input {
+#filter-dropdown-input, #creator-dropdown-input {
   box-sizing: border-box;
   background-image: url('searchicon.png');
   background-position: 14px 12px;
@@ -136,12 +136,12 @@ button {
   border-bottom: 1px solid #ddd;
 }
 
-.filter-dropdown {
+.filter-dropdown, .creator-dropdown{
   position: relative;
   display: inline-block;
 }
 
-.filter-dropdown-content {
+.filter-dropdown-content, .creator-dropdown-content{
   display: none;
   position: absolute;
   background-color: #f6f6f6;
@@ -151,11 +151,11 @@ button {
   z-index: 1;
 }
 
-.filter-dropdown-content li {
+.filter-dropdown-content li, .creator-dropdown-content li{
   color: black;
   padding: 12px 16px;
   text-decoration: none;
   display: block;
 }
 
-.filter-dropdown-content li:hover {background-color: #ddd;}
+.filter-dropdown-content li:hover, .creator-dropdown-content li:hover {background-color: #ddd;}
