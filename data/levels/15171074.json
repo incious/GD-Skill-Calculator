@@ -1,0 +1,42 @@
+{
+  "format": "nandl-calculator",
+  "version": 1,
+  "settings": {
+    "gameFps": 240,
+    "windowFps": 240,
+    "respawnSeconds": 0,
+    "timeUnit": "frames"
+  },
+  "frameWindows": [
+    {"input": 1, "timePosition": 0, "frameWindow": 76},
+    {"input": 2, "timePosition": 39, "frameWindow": 114},
+    {"input": 3, "timePosition": 116, "frameWindow": 151},
+    {"input": 4, "timePosition": 146, "frameWindow": 97},
+    {"input": 5, "timePosition": 214, "frameWindow": 12.616},
+    {"input": 6, "timePosition": 245, "frameWindow": 19.203},
+    {"input": 7, "timePosition": 291, "frameWindow": 18.25},
+    {"input": 8, "timePosition": 317, "frameWindow": 18.46},
+    {"input": 9, "timePosition": 360, "frameWindow": 15.598},
+    {"input": 10, "timePosition": 387, "frameWindow": 18.159},
+    {"input": 11, "timePosition": 432, "frameWindow": 15.926},
+    {"input": 12, "timePosition": 461, "frameWindow": 18.843},
+    {"input": 13, "timePosition": 505, "frameWindow": 13.213},
+    {"input": 14, "timePosition": 534, "frameWindow": 12.349},
+    {"input": 15, "timePosition": 699, "frameWindow": 11.993},
+    {"input": 16, "timePosition": 886, "frameWindow": 10.993},
+    {"input": 17, "timePosition": 1022, "frameWindow": 10.993},
+    {"input": 18, "timePosition": 1327, "frameWindow": 125},
+    {"input": 19, "timePosition": 1390, "frameWindow": 22.499},
+    {"input": 20, "timePosition": 1479, "frameWindow": 37.385},
+    {"input": 21, "timePosition": 1593, "frameWindow": 31.143},
+    {"input": 22, "timePosition": 1729, "frameWindow": 33.141},
+    {"input": 23, "timePosition": 1784, "frameWindow": 72.271},
+    {"input": 24, "timePosition": 1820, "frameWindow": 12.253},
+    {"input": 25, "timePosition": 1858, "frameWindow": 28.566},
+    {"input": 26, "timePosition": 1887, "frameWindow": 11.336},
+    {"input": 27, "timePosition": 1923, "frameWindow": 20.952},
+    {"input": 28, "timePosition": 1960, "frameWindow": 13.113},
+    {"input": 29, "timePosition": 1998, "frameWindow": 18.505},
+    {"input": 30, "timePosition": 2493, "frameWindow": 91.786}
+  ]
+}

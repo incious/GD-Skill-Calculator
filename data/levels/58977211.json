@@ -1,0 +1,13 @@
+{
+  "format": "nandl-calculator",
+  "version": 1,
+  "settings": {
+    "gameFps": 240,
+    "windowFps": 240,
+    "respawnSeconds": 0,
+    "timeUnit": "frames"
+  },
+  "frameWindows": [
+    {"input": 1, "timePosition": 20499, "frameWindow": 37.838}
+  ]
+}
