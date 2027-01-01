@@ -59,7 +59,7 @@ button {
 .four-grid-container{
     display: grid;
     column-gap: 16px;
-    grid-template-columns: auto auto auto auto;
+    /*grid-template-columns: auto auto auto auto;*/
     grid-template-columns: 110px 30px 140px 30px;
     color: #D9CAC7;
 }

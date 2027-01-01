@@ -1,5 +1,5 @@
 ////IMPORTANT: Assumes static/calculator.js and data/precision_data.js have been loaded.
-////uses JQuery
+////uses jQuery
 
 //$.ajaxSetup({
 //    async: false
@@ -22,7 +22,7 @@ $(document).ready(function() {
     $(document).on("click", function(event) {
 
         //Show dropdown content if input clicked
-        if (event.target.id == "filter-dropdown-input"){
+        if (event.target.id === "filter-dropdown-input"){
             $(".filter-dropdown-content").show();
         }
         // Check if the click was NOT inside element of interest. Hide element if so.
@@ -32,7 +32,7 @@ $(document).ready(function() {
     });
 
     $("#filter-dropdown-input").on("keyup click", function() {
-        //TODO: Convert this to JQuery
+        //TODO: Convert this to jQuery
         const input = $(this);
         const filter = input.val().toUpperCase();
         const div = document.getElementById("calc-filter-dropdown-content");
